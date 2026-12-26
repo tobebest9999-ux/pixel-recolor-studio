@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>像素角色自动拆层</title>
+  <link rel="stylesheet" href="/web/style.css" />
+</head>
+<body>
+  <div class="page">
+    <header class="header">
+      <div>
+        <h1>像素角色自动拆层</h1>
+        <p class="subtitle">
+          面向 <strong id="subtitle-style">LPC 风格正面站立单人精灵图</strong>：将单张 64×64 透明 PNG 自动拆分为
+          <code>hair</code>、<code>top</code>、<code>footwear</code>、<code>other</code> 四张原尺寸对齐图层。
+        </p>
+      </div>
+      <div class="status-pill" id="model-status" data-state="loading">
+        <span class="dot"></span>
+        <span id="model-status-text">正在检查模型状态…</span>
+      </div>
+    </header>
+
+    <section class="panel controls-panel">
+      <div class="dropzone" id="dropzone" tabindex="0" role="button" aria-label="上传 64x64 透明 PNG">
+        <input id="file-input" type="file" accept="image/png,.png" hidden />
+        <div class="dropzone-main">
+          <strong>点击选择或拖拽 64×64 透明 PNG 到此处</strong>
+          <span class="hint">仅支持 64×64 带透明背景的 PNG；数据仅在内存推理，不会保存到本地磁盘</span>
+        </div>
+      </div>
+
+      <div class="action-bar">
+        <button id="btn-choose" class="btn btn-primary" type="button">选择 PNG 并拆层</button>
+        <button id="btn-sample" class="btn btn-secondary" type="button" disabled>使用示例（samples/input.png）</button>
+        <button id="btn-download-zip" class="btn btn-accent" type="button" disabled>下载四层 ZIP</button>
+        <div class="bg-toggle" role="group" aria-label="透明背景底纹切换">
+          <span>底纹：</span>
+          <button type="button" class="chip active" data-bg="light">浅灰</button>
+          <button type="button" class="chip" data-bg="dark">深灰</button>
+        </div>
+      </div>
+
+      <div class="constraints-bar">
+        <span><strong>适用范围：</strong><span id="constraint-style">LPC 风格正面站立单人精灵图</span></span>
+        <span><strong>输入要求：</strong>PNG · 64×64 · RGBA 透明背景</span>
+        <span><strong>输出对齐：</strong>原尺寸 64×64，保留输入 RGB / Alpha 与像素坐标</span>
+      </div>
+
+      <div class="alert alert-error" id="error-box" hidden role="alert"></div>
+      <div class="alert alert-info" id="info-box" hidden></div>
+    </section>
+
+    <section class="panel results-panel" id="results-panel" hidden>
+      <div class="results-header">
+        <div>
+          <h2>拆层结果</h2>
+          <p class="meta-line" id="result-meta"></p>
+        </div>
+        <div class="zoom-note">画布按 3×（192×192）邻近插值放大预览，导出文件为原始 64×64 PNG</div>
+      </div>
+
+      <div class="cards-grid" id="cards-grid">
+        <article class="sprite-card sprite-card-input">
+          <div class="card-head">
+            <span class="card-title">输入原图</span>
+            <span class="badge">input · 64×64</span>
+          </div>
+          <div class="canvas-stage bg-light">
+            <img id="img-input" class="pixel-art" alt="输入原图" />
+          </div>
+          <div class="card-foot" id="input-stats"></div>
+        </article>
+
+        <div class="layers-grid" id="layers-grid"></div>
+      </div>
+    </section>
+  </div>
+
+  <script src="/web/app.js"></script>
+</body>
+</html>

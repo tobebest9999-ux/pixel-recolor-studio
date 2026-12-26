@@ -1,0 +1,1117 @@
+{
+  "steps": [
+    2400,
+    1600
+  ],
+  "hashes": [
+    "b227298d78b687df7909ef0f69425849a81649b6546d4273fb0b10ee53b89d3e",
+    "87a6d9a925baa1ce233ba8d756d12ccfab1c935a313883e4942ce32f11896158",
+    "6bd8cec49c545694741102f4d9e03a6191688bc79e7abeda26211eb5444880e7",
+    "473233f0d108210d1f4d6f90b62b052f2ba6b8d9c3864bc555910626d2d03b44",
+    "6a147dcccc3c5a63cc39dd44c264be0e094f35b804955e7ed36f0ac768e95404"
+  ],
+  "selected": {
+    "strategy": "learned",
+    "policy": {
+      "initial": 0.6,
+      "confidence": 0.8,
+      "distance_cost": 0.13,
+      "later_cost": 0.08,
+      "color_radius": 1,
+      "color_threshold": 20
+    },
+    "score": 0.976151,
+    "groups": {
+      "basic": {
+        "n": 62,
+        "mean": [
+          0.990912,
+          0.993919,
+          0.995472
+        ],
+        "drops": 0,
+        "second_drops": 0,
+        "at80": 62
+      },
+      "decor": {
+        "n": 48,
+        "mean": [
+          0.982962,
+          0.9916,
+          0.99453
+        ],
+        "drops": 0,
+        "second_drops": 0,
+        "at80": 48
+      },
+      "idle": {
+        "n": 237,
+        "mean": [
+          0.911634,
+          0.935625,
+          0.9503
+        ],
+        "drops": 17,
+        "second_drops": 9,
+        "at80": 237
+      },
+      "kit": {
+        "n": 144,
+        "mean": [
+          0.987176,
+          0.992635,
+          0.99538
+        ],
+        "drops": 0,
+        "second_drops": 0,
+        "at80": 143
+      }
+    }
+  },
+  "trials": [
+    {
+      "strategy": "average",
+      "policy": {
+        "initial": 0.5,
+        "confidence": 0.66,
+        "distance_cost": 0.12,
+        "later_cost": 0.1,
+        "color_radius": 2,
+        "color_threshold": 32
+      },
+      "score": 0.792782,
+      "groups": {
+        "basic": {
+          "n": 62,
+          "mean": [
+            0.885076,
+            0.898922,
+            0.906325
+          ],
+          "drops": 5,
+          "second_drops": 1,
+          "at80": 62
+        },
+        "decor": {
+          "n": 48,
+          "mean": [
+            0.416902,
+            0.621117,
+            0.711407
+          ],
+          "drops": 1,
+          "second_drops": 0,
+          "at80": 21
+        },
+        "idle": {
+          "n": 237,
+          "mean": [
+            0.787325,
+            0.853819,
+            0.886476
+          ],
+          "drops": 8,
+          "second_drops": 6,
+          "at80": 200
+        },
+        "kit": {
+          "n": 144,
+          "mean": [
+            0.788162,
+            0.880056,
+            0.908137
+          ],
+          "drops": 12,
+          "second_drops": 4,
+          "at80": 129
+        }
+      }
+    },
+    {
+      "strategy": "detail",
+      "policy": {
+        "initial": 0.5,
+        "confidence": 0.66,
+        "distance_cost": 0.12,
+        "later_cost": 0.1,
+        "color_radius": 2,
+        "color_threshold": 32
+      },
+      "score": 0.923781,
+      "groups": {
+        "basic": {
+          "n": 62,
+          "mean": [
+            0.909885,
+            0.915351,
+            0.923516
+          ],
+          "drops": 11,
+          "second_drops": 17,
+          "at80": 61
+        },
+        "decor": {
+          "n": 48,
+          "mean": [
+            0.905686,
+            0.920859,
+            0.931976
+          ],
+          "drops": 3,
+          "second_drops": 2,
+          "at80": 47
+        },
+        "idle": {
+          "n": 237,
+          "mean": [
+            0.908668,
+            0.933143,
+            0.948435
+          ],
+          "drops": 24,
+          "second_drops": 20,
+          "at80": 237
+        },
+        "kit": {
+          "n": 144,
+          "mean": [
+            0.924675,
+            0.95428,
+            0.9699
+          ],
+          "drops": 3,
+          "second_drops": 5,
+          "at80": 141
+        }
+      }
+    },
+    {
+      "strategy": "learned",
+      "policy": {
+        "initial": 0.5,
+        "confidence": 0.66,
+        "distance_cost": 0.12,
+        "later_cost": 0.1,
+        "color_radius": 2,
+        "color_threshold": 32
+      },
+      "score": 0.975536,
+      "groups": {
+        "basic": {
+          "n": 62,
+          "mean": [
+            0.99118,
+            0.994493,
+            0.996533
+          ],
+          "drops": 0,
+          "second_drops": 0,
+          "at80": 62
+        },
+        "decor": {
+          "n": 48,
+          "mean": [
+            0.980774,
+            0.990238,
+            0.993455
+          ],
+          "drops": 1,
+          "second_drops": 2,
+          "at80": 48
+        },
+        "idle": {
+          "n": 237,
+          "mean": [
+            0.914178,
+            0.938163,
+            0.95278
+          ],
+          "drops": 28,
+          "second_drops": 13,
+          "at80": 237
+        },
+        "kit": {
+          "n": 144,
+          "mean": [
+            0.987341,
+            0.992682,
+            0.995365
+          ],
+          "drops": 0,
+          "second_drops": 0,
+          "at80": 143
+        }
+      }
+    },
+    {
+      "strategy": "hybrid",
+      "policy": {
+        "initial": 0.5,
+        "confidence": 0.66,
+        "distance_cost": 0.12,
+        "later_cost": 0.1,
+        "color_radius": 2,
+        "color_threshold": 32
+      },
+      "score": 0.973697,
+      "groups": {
+        "basic": {
+          "n": 62,
+          "mean": [
+            0.991915,
+            0.994766,
+            0.997108
+          ],
+          "drops": 0,
+          "second_drops": 0,
+          "at80": 62
+        },
+        "decor": {
+          "n": 48,
+          "mean": [
+            0.979866,
+            0.986976,
+            0.989754
+          ],
+          "drops": 4,
+          "second_drops": 3,
+          "at80": 48
+        },
+        "idle": {
+          "n": 237,
+          "mean": [
+            0.91071,
+            0.935991,
+            0.950589
+          ],
+          "drops": 20,
+          "second_drops": 11,
+          "at80": 237
+        },
+        "kit": {
+          "n": 144,
+          "mean": [
+            0.984969,
+            0.993166,
+            0.995804
+          ],
+          "drops": 1,
+          "second_drops": 1,
+          "at80": 143
+        }
+      }
+    },
+    {
+      "strategy": "detail_mix",
+      "policy": {
+        "initial": 0.5,
+        "confidence": 0.66,
+        "distance_cost": 0.12,
+        "later_cost": 0.1,
+        "color_radius": 2,
+        "color_threshold": 32
+      },
+      "score": 0.904965,
+      "groups": {
+        "basic": {
+          "n": 62,
+          "mean": [
+            0.905734,
+            0.914759,
+            0.921837
+          ],
+          "drops": 10,
+          "second_drops": 6,
+          "at80": 62
+        },
+        "decor": {
+          "n": 48,
+          "mean": [
+            0.832804,
+            0.884724,
+            0.90592
+          ],
+          "drops": 6,
+          "second_drops": 7,
+          "at80": 41
+        },
+        "idle": {
+          "n": 237,
+          "mean": [
+            0.877526,
+            0.915139,
+            0.93637
+          ],
+          "drops": 14,
+          "second_drops": 5,
+          "at80": 235
+        },
+        "kit": {
+          "n": 144,
+          "mean": [
+            0.918228,
+            0.949722,
+            0.963138
+          ],
+          "drops": 8,
+          "second_drops": 8,
+          "at80": 139
+        }
+      }
+    },
+    {
+      "strategy": "stack",
+      "policy": {
+        "initial": 0.5,
+        "confidence": 0.66,
+        "distance_cost": 0.12,
+        "later_cost": 0.1,
+        "color_radius": 2,
+        "color_threshold": 32
+      },
+      "score": 0.966117,
+      "groups": {
+        "basic": {
+          "n": 62,
+          "mean": [
+            0.977649,
+            0.984265,
+            0.98988
+          ],
+          "drops": 1,
+          "second_drops": 2,
+          "at80": 62
+        },
+        "decor": {
+          "n": 48,
+          "mean": [
+            0.962972,
+            0.975636,
+            0.98078
+          ],
+          "drops": 5,
+          "second_drops": 2,
+          "at80": 48
+        },
+        "idle": {
+          "n": 237,
+          "mean": [
+            0.91243,
+            0.937111,
+            0.951877
+          ],
+          "drops": 26,
+          "second_drops": 15,
+          "at80": 237
+        },
+        "kit": {
+          "n": 144,
+          "mean": [
+            0.973636,
+            0.988442,
+            0.993956
+          ],
+          "drops": 1,
+          "second_drops": 0,
+          "at80": 143
+        }
+      }
+    },
+    {
+      "strategy": "learned",
+      "policy": {
+        "initial": 0.5,
+        "confidence": 0.82,
+        "distance_cost": 0.1,
+        "later_cost": 0.06,
+        "color_radius": 1,
+        "color_threshold": 24
+      },
+      "score": 0.975961,
+      "groups": {
+        "basic": {
+          "n": 62,
+          "mean": [
+            0.99118,
+            0.994116,
+            0.995905
+          ],
+          "drops": 0,
+          "second_drops": 0,
+          "at80": 62
+        },
+        "decor": {
+          "n": 48,
+          "mean": [
+            0.980774,
+            0.990357,
+            0.99366
+          ],
+          "drops": 0,
+          "second_drops": 0,
+          "at80": 48
+        },
+        "idle": {
+          "n": 237,
+          "mean": [
+            0.914178,
+            0.936996,
+            0.951418
+          ],
+          "drops": 24,
+          "second_drops": 8,
+          "at80": 237
+        },
+        "kit": {
+          "n": 144,
+          "mean": [
+            0.987341,
+            0.992377,
+            0.994954
+          ],
+          "drops": 0,
+          "second_drops": 0,
+          "at80": 143
+        }
+      }
+    },
+    {
+      "strategy": "learned",
+      "policy": {
+        "initial": 0.5,
+        "confidence": 0.91,
+        "distance_cost": 0.06,
+        "later_cost": 0.04,
+        "color_radius": 1,
+        "color_threshold": 15
+      },
+      "score": 0.976136,
+      "groups": {
+        "basic": {
+          "n": 62,
+          "mean": [
+            0.99118,
+            0.993649,
+            0.995177
+          ],
+          "drops": 0,
+          "second_drops": 0,
+          "at80": 62
+        },
+        "decor": {
+          "n": 48,
+          "mean": [
+            0.980774,
+            0.990422,
+            0.993734
+          ],
+          "drops": 0,
+          "second_drops": 0,
+          "at80": 48
+        },
+        "idle": {
+          "n": 237,
+          "mean": [
+            0.914178,
+            0.935875,
+            0.949559
+          ],
+          "drops": 11,
+          "second_drops": 7,
+          "at80": 237
+        },
+        "kit": {
+          "n": 144,
+          "mean": [
+            0.987341,
+            0.991843,
+            0.994217
+          ],
+          "drops": 0,
+          "second_drops": 0,
+          "at80": 143
+        }
+      }
+    },
+    {
+      "strategy": "learned",
+      "policy": {
+        "initial": 0.5,
+        "confidence": 0.55,
+        "distance_cost": 0.1,
+        "later_cost": 0.12,
+        "color_radius": 3,
+        "color_threshold": 36
+      },
+      "score": 0.974877,
+      "groups": {
+        "basic": {
+          "n": 62,
+          "mean": [
+            0.99118,
+            0.995331,
+            0.997215
+          ],
+          "drops": 1,
+          "second_drops": 0,
+          "at80": 62
+        },
+        "decor": {
+          "n": 48,
+          "mean": [
+            0.980774,
+            0.989179,
+            0.99221
+          ],
+          "drops": 2,
+          "second_drops": 4,
+          "at80": 48
+        },
+        "idle": {
+          "n": 237,
+          "mean": [
+            0.914178,
+            0.938235,
+            0.952528
+          ],
+          "drops": 27,
+          "second_drops": 14,
+          "at80": 237
+        },
+        "kit": {
+          "n": 144,
+          "mean": [
+            0.987341,
+            0.992813,
+            0.995752
+          ],
+          "drops": 0,
+          "second_drops": 0,
+          "at80": 143
+        }
+      }
+    },
+    {
+      "strategy": "learned",
+      "policy": {
+        "initial": 0.5,
+        "confidence": 0.74,
+        "distance_cost": 0.18,
+        "later_cost": 0.12,
+        "color_radius": 2,
+        "color_threshold": 24
+      },
+      "score": 0.976,
+      "groups": {
+        "basic": {
+          "n": 62,
+          "mean": [
+            0.99118,
+            0.994693,
+            0.996532
+          ],
+          "drops": 0,
+          "second_drops": 0,
+          "at80": 62
+        },
+        "decor": {
+          "n": 48,
+          "mean": [
+            0.980774,
+            0.990746,
+            0.994102
+          ],
+          "drops": 0,
+          "second_drops": 1,
+          "at80": 48
+        },
+        "idle": {
+          "n": 237,
+          "mean": [
+            0.914178,
+            0.93777,
+            0.952109
+          ],
+          "drops": 26,
+          "second_drops": 11,
+          "at80": 237
+        },
+        "kit": {
+          "n": 144,
+          "mean": [
+            0.987341,
+            0.992648,
+            0.995306
+          ],
+          "drops": 0,
+          "second_drops": 0,
+          "at80": 143
+        }
+      }
+    },
+    {
+      "strategy": "learned",
+      "policy": {
+        "initial": 0.6,
+        "confidence": 0.8,
+        "distance_cost": 0.13,
+        "later_cost": 0.08,
+        "color_radius": 1,
+        "color_threshold": 20
+      },
+      "score": 0.976151,
+      "groups": {
+        "basic": {
+          "n": 62,
+          "mean": [
+            0.990912,
+            0.993919,
+            0.995472
+          ],
+          "drops": 0,
+          "second_drops": 0,
+          "at80": 62
+        },
+        "decor": {
+          "n": 48,
+          "mean": [
+            0.982962,
+            0.9916,
+            0.99453
+          ],
+          "drops": 0,
+          "second_drops": 0,
+          "at80": 48
+        },
+        "idle": {
+          "n": 237,
+          "mean": [
+            0.911634,
+            0.935625,
+            0.9503
+          ],
+          "drops": 17,
+          "second_drops": 9,
+          "at80": 237
+        },
+        "kit": {
+          "n": 144,
+          "mean": [
+            0.987176,
+            0.992635,
+            0.99538
+          ],
+          "drops": 0,
+          "second_drops": 0,
+          "at80": 143
+        }
+      }
+    },
+    {
+      "strategy": "learned",
+      "policy": {
+        "initial": 0.4,
+        "confidence": 0.8,
+        "distance_cost": 0.13,
+        "later_cost": 0.08,
+        "color_radius": 1,
+        "color_threshold": 20
+      },
+      "score": 0.975886,
+      "groups": {
+        "basic": {
+          "n": 62,
+          "mean": [
+            0.990852,
+            0.993524,
+            0.995564
+          ],
+          "drops": 0,
+          "second_drops": 0,
+          "at80": 62
+        },
+        "decor": {
+          "n": 48,
+          "mean": [
+            0.976956,
+            0.987954,
+            0.992361
+          ],
+          "drops": 0,
+          "second_drops": 0,
+          "at80": 48
+        },
+        "idle": {
+          "n": 237,
+          "mean": [
+            0.916938,
+            0.939604,
+            0.952528
+          ],
+          "drops": 19,
+          "second_drops": 10,
+          "at80": 237
+        },
+        "kit": {
+          "n": 144,
+          "mean": [
+            0.986959,
+            0.991833,
+            0.994923
+          ],
+          "drops": 0,
+          "second_drops": 0,
+          "at80": 143
+        }
+      }
+    },
+    {
+      "strategy": "hybrid",
+      "policy": {
+        "initial": 0.5,
+        "confidence": 0.82,
+        "distance_cost": 0.1,
+        "later_cost": 0.06,
+        "color_radius": 1,
+        "color_threshold": 24
+      },
+      "score": 0.974706,
+      "groups": {
+        "basic": {
+          "n": 62,
+          "mean": [
+            0.991915,
+            0.994345,
+            0.99632
+          ],
+          "drops": 0,
+          "second_drops": 0,
+          "at80": 62
+        },
+        "decor": {
+          "n": 48,
+          "mean": [
+            0.979866,
+            0.988179,
+            0.992399
+          ],
+          "drops": 2,
+          "second_drops": 2,
+          "at80": 48
+        },
+        "idle": {
+          "n": 237,
+          "mean": [
+            0.91071,
+            0.935005,
+            0.949015
+          ],
+          "drops": 15,
+          "second_drops": 6,
+          "at80": 237
+        },
+        "kit": {
+          "n": 144,
+          "mean": [
+            0.984969,
+            0.992728,
+            0.995389
+          ],
+          "drops": 0,
+          "second_drops": 0,
+          "at80": 143
+        }
+      }
+    },
+    {
+      "strategy": "hybrid",
+      "policy": {
+        "initial": 0.5,
+        "confidence": 0.91,
+        "distance_cost": 0.06,
+        "later_cost": 0.04,
+        "color_radius": 1,
+        "color_threshold": 15
+      },
+      "score": 0.975268,
+      "groups": {
+        "basic": {
+          "n": 62,
+          "mean": [
+            0.991915,
+            0.994784,
+            0.996771
+          ],
+          "drops": 0,
+          "second_drops": 0,
+          "at80": 62
+        },
+        "decor": {
+          "n": 48,
+          "mean": [
+            0.979866,
+            0.988008,
+            0.992061
+          ],
+          "drops": 0,
+          "second_drops": 1,
+          "at80": 48
+        },
+        "idle": {
+          "n": 237,
+          "mean": [
+            0.91071,
+            0.932888,
+            0.946016
+          ],
+          "drops": 7,
+          "second_drops": 2,
+          "at80": 237
+        },
+        "kit": {
+          "n": 144,
+          "mean": [
+            0.984969,
+            0.992339,
+            0.994942
+          ],
+          "drops": 0,
+          "second_drops": 0,
+          "at80": 143
+        }
+      }
+    },
+    {
+      "strategy": "hybrid",
+      "policy": {
+        "initial": 0.5,
+        "confidence": 0.55,
+        "distance_cost": 0.1,
+        "later_cost": 0.12,
+        "color_radius": 3,
+        "color_threshold": 36
+      },
+      "score": 0.973574,
+      "groups": {
+        "basic": {
+          "n": 62,
+          "mean": [
+            0.991915,
+            0.994579,
+            0.996256
+          ],
+          "drops": 0,
+          "second_drops": 0,
+          "at80": 62
+        },
+        "decor": {
+          "n": 48,
+          "mean": [
+            0.979866,
+            0.985048,
+            0.989017
+          ],
+          "drops": 2,
+          "second_drops": 5,
+          "at80": 48
+        },
+        "idle": {
+          "n": 237,
+          "mean": [
+            0.91071,
+            0.936063,
+            0.950838
+          ],
+          "drops": 23,
+          "second_drops": 15,
+          "at80": 237
+        },
+        "kit": {
+          "n": 144,
+          "mean": [
+            0.984969,
+            0.993241,
+            0.996051
+          ],
+          "drops": 1,
+          "second_drops": 1,
+          "at80": 143
+        }
+      }
+    },
+    {
+      "strategy": "hybrid",
+      "policy": {
+        "initial": 0.5,
+        "confidence": 0.74,
+        "distance_cost": 0.18,
+        "later_cost": 0.12,
+        "color_radius": 2,
+        "color_threshold": 24
+      },
+      "score": 0.974728,
+      "groups": {
+        "basic": {
+          "n": 62,
+          "mean": [
+            0.991915,
+            0.994564,
+            0.996898
+          ],
+          "drops": 0,
+          "second_drops": 0,
+          "at80": 62
+        },
+        "decor": {
+          "n": 48,
+          "mean": [
+            0.979866,
+            0.987993,
+            0.992354
+          ],
+          "drops": 2,
+          "second_drops": 2,
+          "at80": 48
+        },
+        "idle": {
+          "n": 237,
+          "mean": [
+            0.91071,
+            0.935614,
+            0.949814
+          ],
+          "drops": 18,
+          "second_drops": 10,
+          "at80": 237
+        },
+        "kit": {
+          "n": 144,
+          "mean": [
+            0.984969,
+            0.993077,
+            0.995798
+          ],
+          "drops": 0,
+          "second_drops": 0,
+          "at80": 143
+        }
+      }
+    },
+    {
+      "strategy": "hybrid",
+      "policy": {
+        "initial": 0.6,
+        "confidence": 0.8,
+        "distance_cost": 0.13,
+        "later_cost": 0.08,
+        "color_radius": 1,
+        "color_threshold": 20
+      },
+      "score": 0.973592,
+      "groups": {
+        "basic": {
+          "n": 62,
+          "mean": [
+            0.991808,
+            0.994528,
+            0.996595
+          ],
+          "drops": 0,
+          "second_drops": 0,
+          "at80": 62
+        },
+        "decor": {
+          "n": 48,
+          "mean": [
+            0.976376,
+            0.986514,
+            0.991959
+          ],
+          "drops": 0,
+          "second_drops": 3,
+          "at80": 48
+        },
+        "idle": {
+          "n": 237,
+          "mean": [
+            0.9035,
+            0.928867,
+            0.944998
+          ],
+          "drops": 10,
+          "second_drops": 5,
+          "at80": 237
+        },
+        "kit": {
+          "n": 144,
+          "mean": [
+            0.985042,
+            0.992946,
+            0.995477
+          ],
+          "drops": 0,
+          "second_drops": 0,
+          "at80": 143
+        }
+      }
+    },
+    {
+      "strategy": "hybrid",
+      "policy": {
+        "initial": 0.4,
+        "confidence": 0.8,
+        "distance_cost": 0.13,
+        "later_cost": 0.08,
+        "color_radius": 1,
+        "color_threshold": 20
+      },
+      "score": 0.9741,
+      "groups": {
+        "basic": {
+          "n": 62,
+          "mean": [
+            0.988657,
+            0.992779,
+            0.994765
+          ],
+          "drops": 1,
+          "second_drops": 0,
+          "at80": 62
+        },
+        "decor": {
+          "n": 48,
+          "mean": [
+            0.97965,
+            0.98872,
+            0.992448
+          ],
+          "drops": 2,
+          "second_drops": 2,
+          "at80": 48
+        },
+        "idle": {
+          "n": 237,
+          "mean": [
+            0.913561,
+            0.93595,
+            0.949388
+          ],
+          "drops": 14,
+          "second_drops": 9,
+          "at80": 237
+        },
+        "kit": {
+          "n": 144,
+          "mean": [
+            0.983702,
+            0.992159,
+            0.99508
+          ],
+          "drops": 0,
+          "second_drops": 0,
+          "at80": 143
+        }
+      }
+    }
+  ]
+}

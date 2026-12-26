@@ -1,0 +1,13 @@
+{
+  "step": 600,
+  "policy": {
+    "initial": 0.5,
+    "confidence": 0.67,
+    "distance_cost": 0.06,
+    "later_cost": 0.03,
+    "color_radius": 0,
+    "color_threshold": 0
+  },
+  "sha256": "873baba2eace4e69732b9d0f21cd74681f55731f3ddabbdefcfc07b01af1d59f",
+  "base": "d616fa4924fc517d6ba3451518795d2340c1f9286081b3a47c040d4b17ed4e56"
+}

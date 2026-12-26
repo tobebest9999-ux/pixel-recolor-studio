@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Downloaded official pre-trained backbone (fetched via download_models.py)
+artifacts/dinov2-small.safetensors
+artifacts/*.part
+
+# Optional heavy experiment artifacts / local caches
+artifacts/vision-pilot/
+artifacts/studio-v10/cache/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log

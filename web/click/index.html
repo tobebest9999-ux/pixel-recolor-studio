@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>像素部件选区</title>
+  <link rel="stylesheet" href="/assets/select.css">
+  <script src="/assets/layers.js" defer></script>
+  <script src="/assets/select.js" defer></script>
+</head>
+<body>
+  <main>
+    <header class="page-title">
+      <div>
+        <h1><span class="glyph" aria-hidden="true"></span>像素部件选区</h1>
+        <p>拖入或粘贴 64×64 透明 PNG，点选部件、分层换色并导出。</p>
+      </div>
+      <div class="file-actions">
+        <button type="button" id="sample">示例角色 1</button>
+        <button type="button" id="sample-wings">示例角色 2</button>
+        <label class="button" for="open-project">打开项目</label>
+        <input type="file" id="open-project" accept=".zip,application/zip" class="visually-hidden">
+        <label class="button upload" for="file">上传 PNG</label>
+        <input type="file" id="file" accept="image/png,.png" class="visually-hidden">
+      </div>
+    </header>
+
+    <section class="toolbar" aria-label="选区工具">
+      <div class="modes" role="group" aria-label="编辑范围">
+        <button type="button" id="region" aria-pressed="true">智能选区</button>
+        <button type="button" id="pixel" aria-pressed="false">逐像素</button>
+      </div>
+      <div class="modes" role="group" aria-label="选点模式">
+        <button type="button" id="include" aria-pressed="true"><i aria-hidden="true">+</i> 加选</button>
+        <button type="button" id="exclude" aria-pressed="false"><i aria-hidden="true">−</i> 减选</button>
+      </div>
+      <label class="scope">纠错 <select id="scope">
+        <option value="auto">自动</option><option value="region">区域</option><option value="fine">精修</option>
+      </select></label>
+      <label title="纠错时参考附近的相似颜色。若相邻部件颜色接近，可撤销后关闭再试。">
+        <input type="checkbox" id="color-assist" checked> 颜色辅助
+      </label>
+      <button type="button" id="undo" disabled>撤销</button>
+      <button type="button" id="redo" disabled>重做</button>
+      <button type="button" id="clear" disabled>清空</button>
+      <label class="model">模型 <select id="model" disabled><option value="">检测中</option></select></label>
+    </section>
+
+    <div class="panels">
+      <section class="panel" aria-labelledby="source-heading">
+        <div class="panel-title"><h2 id="source-heading">角色原图</h2>
+          <span class="filename" id="filename"></span>
+          <button id="overlay" type="button" aria-pressed="true" title="显示或隐藏选区标记 (H)">隐藏标记</button>
+        </div>
+        <div class="stage" id="stage">
+          <div class="viewport" id="viewport"><div id="drawing">
+          <canvas id="source" width="64" height="64" tabindex="0"
+            aria-label="用鼠标或方向键选择像素，回车添加选点"></canvas>
+          </div></div>
+          <p id="empty-source">加载角色中…</p>
+        </div>
+        <div class="view-tools">
+          <span id="position">X –　Y –</span>
+          <label><input id="grid" type="checkbox"> 像素网格</label>
+          <label>放大 <select id="zoom"><option value="1">1×</option><option value="2">2×</option><option value="3">3×</option></select></label>
+        </div>
+        <div id="candidates" role="group" aria-label="首点候选选区" hidden></div>
+        <p class="hint" id="hint">先点要保留的部件。如果选多了，切换到减选后点击多出的区域。</p>
+      </section>
+
+      <section class="panel" aria-labelledby="result-heading">
+        <div class="panel-title"><h2 id="result-heading">当前选区</h2>
+          <span id="change" role="status"></span>
+        </div>
+        <div class="stage">
+          <img id="result" width="64" height="64" alt="选区导出预览" hidden>
+          <p id="empty-result">在原图上添加第一个选点</p>
+        </div>
+        <div class="result-actions">
+          <span id="count">0 个像素</span>
+          <a id="download" class="button export" aria-disabled="true">下载选区 PNG</a>
+        </div>
+        <div class="recolor-actions">
+          <label for="paint-color">换色颜色</label>
+          <input type="color" id="paint-color" value="#406ac4">
+          <button type="button" id="recolor" disabled>预览换色</button>
+          <button type="button" id="reset-color" hidden>恢复原色</button>
+          <a id="download-variant" class="button" hidden>下载换色 PNG</a>
+        </div>
+        <div class="layer-save">
+          <label for="layer-name">图层名</label>
+          <input id="layer-name" type="text" maxlength="32" placeholder="部件 1" disabled autocomplete="off">
+          <button id="save-layer" class="export" type="button" disabled>存为图层</button>
+        </div>
+      </section>
+    </div>
+    <p class="message" id="message" role="status" aria-live="polite"></p>
+    <section class="panel layers" aria-labelledby="layers-title">
+      <div class="layers-head">
+        <h2 id="layers-title">已存图层 <span id="layer-count">0 / 32</span></h2>
+        <a id="download-combined" class="button" hidden>下载已存合成 PNG</a>
+        <button id="export-project" class="export" disabled>下载项目 ZIP</button>
+      </div>
+      <ul id="layer-list" hidden></ul>
+      <p id="layer-note">项目 ZIP 保留原图、选区和图层颜色，可在本机重新打开。</p>
+    </section>
+    <footer><span>右键减选　B 画笔　H 标记　Ctrl + Z 撤销　Ctrl + Y 重做　方向键定位，回车选点</span><span id="engine">本机推理 · DINOv2 + U-Net</span></footer>
+  </main>
+</body>
+</html>
